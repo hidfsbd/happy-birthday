@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc mừng sinh nhật Mẹ ❤️</title>
+    <meta name="description" content="Trang web chúc mừng sinh nhật đặc biệt dành tặng Mẹ yêu">
+    <meta property="og:title" content="Chúc mừng sinh nhật Mẹ ❤️">
+    <meta property="og:description" content="Món quà sinh nhật đặc biệt từ con">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎂</text></svg>">
+    
+    <style>
+        :root {
+            --bg: linear-gradient(135deg, #fce4ec 0%, #f8bbd9 50%, #fff3e0 100%);
+            --card: rgba(255, 255, 255, 0.25);
+            --card-border: rgba(255, 255, 255, 0.3);
+            --text: #2d1b69;
+            --text-secondary: #5a4fcf;
+            --accent: #ffd54f;
+            --accent-hover: #ffcc02;
+            --shadow: rgba(0, 0, 0, 0.1);
+            --shadow-hover: rgba(0, 0, 0, 0.15);
+        }
+
+        [data-theme="dark"] {
+            --bg: linear-gradient(135deg, #2d1b69 0%, #512da8 50%, #1a237e 100%);
+            --card: rgba(255, 255, 255, 0.1);
+            --card-border: rgba(255, 255, 255, 0.2);
+            --text: #ffffff;
+            --text-secondary: #e1bee7;
+            --accent: #ffd54f;
+            --accent-hover: #ffcc02;
+            --shadow: rgba(0, 0, 0, 0.3);
+            --shadow-hover: rgba(0, 0, 0, 0.4);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+            font-size: var(--font-size, 16px);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .glass-card {
+            background: var(--card);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 8px 32px var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px var(--shadow-hover);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 3rem 0;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, var(--text), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 3vw, 1.3rem);
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .mom-photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 4px solid var(--accent);
+            box-shadow: 0 8px 24px var(--shadow);
+            margin: 2rem auto;
+            display: block;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .mom-photo:hover {
+            transform: scale(1.05);
+        }
+
+        .button-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: var(--accent);
+            color: var(--text);
+            box-shadow: 0 4px 15px rgba(255, 213, 79, 0.3);
+            min-width: 150px;
+        }
+
+        .btn:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 213, 79, 0.4);
+        }
+
+        .btn:focus {
+            outline: 3px solid var(--accent);
+            outline-offset: 2px;
+        }
+
+        .btn-secondary {
+            background: var(--card);
+            color: var(--text);
+            border: 2px solid var(--accent);
+        }
+
+        .btn-secondary:hover {
+            background: var(--accent);
+        }
+
+        /* Controls */
+        .controls {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+            z-index: 1000;
+        }
+
+        .control-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: none;
+            background: var(--card);
+            backdrop-filter: blur(20px);
+            color: var(--text);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px var(--shadow);
+        }
+
+        .control-btn:hover {
+            transform: scale(1.1);
+            background: var(--accent);
+        }
+
+        /* Slideshow */
+        .slideshow-container {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 32px var(--shadow);
+        }
+
+        .slide {
+            display: none;
+            position: relative;
+        }
+
+        .slide.active {
+            display: block;
+        }
+
+        .slide img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .slide-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 1rem;
+            cursor: pointer;
+            font-size: 1.5rem;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+
+        .slide-nav:hover {
+            background: rgba(0, 0, 0, 0.7);
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .prev {
+            left: 20px;
+        }
+
+        .next {
+            right: 20px;
+        }
+
+        .dots-container {
+            text-align: center;
+            margin-top: 1rem;
+        }
+
+        .dot {
+            height: 15px;
+            width: 15px;
+            margin: 0 5px;
+            background-color: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            display: inline-block;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .dot.active,
+        .dot:hover {
+            background-color: var(--accent);
+            transform: scale(1.2);
+        }
+
+        /* Wishes Section */
+        .wishes-container {
+            text-align: center;
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+
+        .wish-text {
+            font-size: clamp(1.3rem, 4vw, 1.8rem);
+            font-weight: 500;
+            color: var(--text);
+            margin-bottom: 2rem;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.5s ease;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .wish-text.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .wish-controls {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline-item {
+            display: flex;
+            align-items: center;
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .timeline-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-right: 2rem;
+            box-shadow: 0 4px 15px rgba(255, 213, 79, 0.3);
+            flex-shrink: 0;
+        }
+
+        .timeline-content {
+            background: var(--card);
+            padding: 1.5rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--card-border);
+            flex: 1;
+        }
+
+        .timeline-year {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-text {
+            font-size: 1rem;
+            color: var(--text-secondary);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 3rem 0;
+            margin-top: 4rem;
+        }
+
+        .footer p {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 1rem;
+        }
+
+        .footer .year {
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        /* Confetti Canvas */
+        #confetti-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        /* YouTube Player */
+        #youtube-player {
+            position: fixed;
+            top: -1000px;
+            left: -1000px;
+            width: 1px;
+            height: 1px;
+            opacity: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .glass-card {
+                padding: 1.5rem;
+                margin: 1.5rem 0;
+                border-radius: 20px;
+            }
+
+            .timeline-item {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .timeline-icon {
+                margin-right: 0;
+                margin-bottom: 1rem;
+            }
+
+            .controls {
+                top: 10px;
+                right: 10px;
+            }
+
+            .control-btn {
+                width: 45px;
+                height: 45px;
+                font-size: 1rem;
+            }
+        }
+
+        /* Accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* Focus styles */
+        *:focus {
+            outline: 3px solid var(--accent);
+            outline-offset: 2px;
+        }
+
+        /* Loading animation */
+        .loading {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .loading.loaded {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Controls -->
+    <div class="controls">
+        <button class="control-btn" id="theme-toggle" aria-label="Chuyển đổi chế độ sáng/tối" title="Chế độ sáng/tối">🌞</button>
+        <button class="control-btn" id="font-increase" aria-label="Phóng to chữ" title="Phóng to chữ">A+</button>
+        <button class="control-btn" id="font-decrease" aria-label="Thu nhỏ chữ" title="Thu nhỏ chữ">A-</button>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- YouTube Player (hidden) -->
+    <div id="youtube-player"></div>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero loading">
+            <div class="glass-card">
+                <h1>Chúc mừng sinh nhật Mẹ ❤️</h1>
+                <p>Chúc mẹ sinh nhật vui vẻ, tuổi mới luôn vui tươi càng ngày càng trẻ ra !</p>
+                
+                <img src="https://sf-static.upanhlaylink.com/img/image_202508125efb03b193905d2e07366b5341ae3607.jpg" 
+                     alt="Ảnh chân dung Mẹ yêu" 
+                     class="mom-photo"
+                     onerror="this.src='/placeholder.svg?height=200&width=200'">
+                
+                <div class="button-group">
+                    <button class="btn" id="play-music" aria-label="Phát nhạc sinh nhật">▶ Phát nhạc</button>
+                    <button class="btn" id="pause-music" aria-label="Tạm dừng nhạc" style="display: none;">⏸ Tạm dừng</button>
+                    <button class="btn" id="confetti-btn" aria-label="Bắn pháo hoa chúc mừng">🎉 Chúc mừng Mẹ</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slideshow Section -->
+        <section class="loading">
+            <div class="glass-card">
+                <h2 style="text-align: center; margin-bottom: 2rem; font-size: 2rem;"> Ảnh đẹp của mẹ    </h2>
+                <div class="slideshow-container">
+                    <div class="slide active">
+                        <img src="https://sf-static.upanhlaylink.com/img/image_2025081284d935b5acaf217319518e925de342ee.jpg" 
+                             alt="BENCODE1" 
+                             loading="lazy">
+                    </div>
+                    <div class="slide">
+                        <img src="/placeholder.svg?height=400&width=800" 
+                             alt="BENCODE2" 
+                             loading="lazy">
+                    </div>
+                    <div class="slide">
+                        <img src="/placeholder.svg?height=400&width=800" 
+                             alt="BENCODE3" 
+                             loading="lazy">
+                    </div>
+                    <div class="slide">
+                        <img src="/placeholder.svg?height=400&width=800" 
+                             alt="BENCODE4" 
+                             loading="lazy">
+                    </div>
+                    
+                    <button class="slide-nav prev" onclick="changeSlide(-1)" aria-label="Ảnh trước">❮</button>
+                    <button class="slide-nav next" onclick="changeSlide(1)" aria-label="Ảnh tiếp theo">❯</button>
+                </div>
+                
+                <div class="dots-container">
+                    <span class="dot active" onclick="currentSlide(1)" aria-label="Ảnh 1"></span>
+                    <span class="dot" onclick="currentSlide(2)" aria-label="Ảnh 2"></span>
+                    <span class="dot" onclick="currentSlide(3)" aria-label="Ảnh 3"></span>
+                    <span class="dot" onclick="currentSlide(4)" aria-label="Ảnh 4"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wishes Section -->
+        <section class="loading">
+            <div class="glass-card">
+                <h2 style="text-align: center; margin-bottom: 2rem; font-size: 2rem;">Lời chúc từ trái tim</h2>
+                <div class="wishes-container">
+                    <div class="wish-text active" id="current-wish">
+                        Chúc Mẹ luôn mạnh khỏe, hạnh phúc và tràn đầy năng lượng tích cực!
+                    </div>
+                    <div class="wish-controls">
+                        <button class="btn btn-secondary" id="toggle-wishes" aria-label="Tạm dừng/tiếp tục lời chúc">⏸ Tạm dừng</button>
+                        <button class="btn btn-secondary" id="next-wish" aria-label="Lời chúc tiếp theo">Tiếp theo</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="loading" style="text-align:center; padding:2rem 0;">
+    <div class="glass-card" style="background: rgba(255,255,255,0.15); border-radius:20px; padding:2rem;">
+        <h2 style="font-size:2rem; margin-bottom:2rem;">🎉 Happy Birthday 🎉</h2>
+        <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3M3IzZ2pyZzQ4emd2ZWhmdXNwaHFld29oaGVpNG9oNWF6MnRyM2Y1ZyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/l0ODOLeSRmn8PJzJ8U/giphy.gif" 
+             alt="Bánh sinh nhật" 
+             style="max-width:100%; height:auto; border-radius:15px; box-shadow:0 4px 20px rgba(0,0,0,0.3);">
+    </div>
+</section>
+
+
+        <!-- Footer -->
+        <footer class="footer loading">
+            <div class="glass-card">
+                <p>Chúc mừng sinh nhật mẹ ❤️</p>
+                <p>by<span class="year" id="current-year">ben<Span></p>
+            </div>
+        </footer>
+    </div>
+
+    <style>
+  .img-doc {
+    width: auto;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  .img-ngang {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+</style>
+
+<div id="gallery" style="display:flex; flex-wrap:wrap; gap:16px; justify-content:center;"></div>
+
+<script>
+    // TODO: Cấu hình các thông tin cá nhân
+    const TEN_ME = "Mẹ";
+    const YT_VIDEO_URL = "https://www.youtube.com/watch?v=90w2RegGf9w&list=RD90w2RegGf9w&start_radio=1"; // Gắn link video YouTube trực tiếp
+    
+    // TODO: Thay bằng đường dẫn ảnh thực tế (3 ảnh dọc trước, ảnh ngang cuối)
+    const DANH_SACH_ANH = [
+        "https://sf-static.upanhlaylink.com/img/image_20250812bb6e9e7df856509145bce45d0a980b43.jpg",
+        "https://sf-static.upanhlaylink.com/img/image_20250812f5a1cee65dc05932220fb47cf9e32bd9.jpg",
+        "https://sf-static.upanhlaylink.com/img/image_20250812fac3537314f69b56d74d54fe823d664f.jpg",
+        "https://sf-static.upanhlaylink.com/img/image_2025081284d935b5acaf217319518e925de342ee.jpg"
+    ];
+    
+    // TODO: Thay bằng lời chúc thực tế (không để trống)
+    const DANH_SACH_LOI_CHUC = [
+        "Chúc mẹ sinh nhật vui vẻ",
+        "Tuổi mới luôn luôn hạnh phúc",
+        "Luôn khỏe mạnh và yêu đời",
+        ""
+    ];
+
+
+
+        // Global variables
+        let currentSlideIndex = 0;
+        let currentWishIndex = 0;
+        let slideInterval;
+        let wishInterval;
+        let wishesPlaying = true;
+        let player;
+        let isPlayerReady = false;
+        let confettiAnimationId;
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeApp();
+        });
+
+        function initializeApp() {
+            // Set current year
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+            
+            // Load saved preferences
+            loadPreferences();
+            
+            // Initialize components
+            initializeSlideshow();
+            initializeWishes();
+            initializeYouTube();
+            initializeEventListeners();
+            initializeIntersectionObserver();
+            
+            // Start auto-play if motion is not reduced
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                startSlideshow();
+                startWishRotation();
+            }
+        }
+
+        // Preferences
+        function loadPreferences() {
+            const theme = localStorage.getItem('theme') || 'light';
+            const fontSize = localStorage.getItem('fontSize') || '16';
+            
+            document.documentElement.setAttribute('data-theme', theme);
+            document.documentElement.style.setProperty('--font-size', fontSize + 'px');
+            
+            updateThemeButton(theme);
+        }
+
+        function updateThemeButton(theme) {
+            const themeBtn = document.getElementById('theme-toggle');
+            themeBtn.textContent = theme === 'dark' ? '🌙' : '🌞';
+            themeBtn.setAttribute('aria-label', theme === 'dark' ? 'Chuyển sang chế độ sáng' : 'Chuyển sang chế độ tối');
+        }
+
+        // Event Listeners
+        function initializeEventListeners() {
+            // Theme toggle
+            document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
+            
+            // Font size controls
+            document.getElementById('font-increase').addEventListener('click', () => changeFontSize(2));
+            document.getElementById('font-decrease').addEventListener('click', () => changeFontSize(-2));
+            
+            // Music controls
+            document.getElementById('play-music').addEventListener('click', playMusic);
+            document.getElementById('pause-music').addEventListener('click', pauseMusic);
+            
+            // Confetti
+            document.getElementById('confetti-btn').addEventListener('click', triggerConfetti);
+            
+            // Wish controls
+            document.getElementById('toggle-wishes').addEventListener('click', toggleWishes);
+            document.getElementById('next-wish').addEventListener('click', nextWish);
+            
+            // Touch events for slideshow
+            let startX = 0;
+            const slideshowContainer = document.querySelector('.slideshow-container');
+            
+            slideshowContainer.addEventListener('touchstart', (e) => {
+                startX = e.touches[0].clientX;
+            });
+            
+            slideshowContainer.addEventListener('touchend', (e) => {
+                const endX = e.changedTouches[0].clientX;
+                const diff = startX - endX;
+                
+                if (Math.abs(diff) > 50) {
+                    if (diff > 0) {
+                        changeSlide(1);
+                    } else {
+                        changeSlide(-1);
+                    }
+                }
+            });
+        }
+
+        // Theme
+        function toggleTheme() {
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            
+            document.documentElement.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeButton(newTheme);
+        }
+
+        // Font Size
+        function changeFontSize(change) {
+            const currentSize = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--font-size')) || 16;
+            const newSize = Math.max(12, Math.min(24, currentSize + change));
+            
+            document.documentElement.style.setProperty('--font-size', newSize + 'px');
+            localStorage.setItem('fontSize', newSize);
+        }
+
+        // Slideshow
+        function initializeSlideshow() {
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.dot');
+            
+            // Update images
+            slides.forEach((slide, index) => {
+                const img = slide.querySelector('img');
+                if (DANH_SACH_ANH[index]) {
+                    img.src = DANH_SACH_ANH[index];
+                }
+            });
+        }
+
+        function startSlideshow() {
+            slideInterval = setInterval(() => {
+                changeSlide(1);
+            }, 5000);
+        }
+
+        function stopSlideshow() {
+            if (slideInterval) {
+                clearInterval(slideInterval);
+            }
+        }
+
+        function changeSlide(direction) {
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.dot');
+            
+            slides[currentSlideIndex].classList.remove('active');
+            dots[currentSlideIndex].classList.remove('active');
+            
+            currentSlideIndex = (currentSlideIndex + direction + slides.length) % slides.length;
+            
+            slides[currentSlideIndex].classList.add('active');
+            dots[currentSlideIndex].classList.add('active');
+        }
+
+        function currentSlide(index) {
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.dot');
+            
+            slides[currentSlideIndex].classList.remove('active');
+            dots[currentSlideIndex].classList.remove('active');
+            
+            currentSlideIndex = index - 1;
+            
+            slides[currentSlideIndex].classList.add('active');
+            dots[currentSlideIndex].classList.add('active');
+        }
+
+        // Wishes
+        function initializeWishes() {
+            displayCurrentWish();
+        }
+
+        function startWishRotation() {
+            wishInterval = setInterval(() => {
+                if (wishesPlaying) {
+                    nextWish();
+                }
+            }, 7000);
+        }
+
+        function displayCurrentWish() {
+            const wishElement = document.getElementById('current-wish');
+            wishElement.style.opacity = '0';
+            
+            setTimeout(() => {
+                wishElement.textContent = DANH_SACH_LOI_CHUC[currentWishIndex];
+                wishElement.style.opacity = '1';
+                
+                // Mini confetti effect
+                if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                    triggerMiniConfetti();
+                }
+            }, 250);
+        }
+
+        function nextWish() {
+            currentWishIndex = (currentWishIndex + 1) % DANH_SACH_LOI_CHUC.length;
+            displayCurrentWish();
+        }
+
+        function toggleWishes() {
+            wishesPlaying = !wishesPlaying;
+            const btn = document.getElementById('toggle-wishes');
+            btn.textContent = wishesPlaying ? '⏸ Tạm dừng' : '▶ Tiếp tục';
+            btn.setAttribute('aria-label', wishesPlaying ? 'Tạm dừng lời chúc' : 'Tiếp tục lời chúc');
+        }
+
+        // YouTube Integration
+        function initializeYouTube() {
+            // Load YouTube IFrame API
+            const tag = document.createElement('script');
+            tag.src = 'https://www.youtube.com/iframe_api';
+            const firstScriptTag = document.getElementsByTagName('script')[0];
+            firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+        }
+
+        // YouTube API callback
+        function onYouTubeIframeAPIReady() {
+            player = new YT.Player('youtube-player', {
+                height: '1',
+                width: '1',
+                videoId: YT_VIDEO_ID,
+                playerVars: {
+                    'autoplay': 0,
+                    'controls': 0,
+                    'disablekb': 1,
+                    'fs': 0,
+                    'modestbranding': 1,
+                    'rel': 0
+                },
+                events: {
+                    'onReady': onPlayerReady,
+                    'onStateChange': onPlayerStateChange
+                }
+            });
+        }
+
+        function onPlayerReady(event) {
+            isPlayerReady = true;
+        }
+
+        function onPlayerStateChange(event) {
+            // Handle player state changes if needed
+        }
+
+        function playMusic() {
+            if (isPlayerReady && player) {
+                player.playVideo();
+                document.getElementById('play-music').style.display = 'none';
+                document.getElementById('pause-music').style.display = 'inline-block';
+            }
+        }
+
+        function pauseMusic() {
+            if (isPlayerReady && player) {
+                player.pauseVideo();
+                document.getElementById('play-music').style.display = 'inline-block';
+                document.getElementById('pause-music').style.display = 'none';
+            }
+        }
+
+        // Confetti Effects
+        function triggerConfetti() {
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                return;
+            }
+            
+            const canvas = document.getElementById('confetti-canvas');
+            const ctx = canvas.getContext('2d');
+            
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            
+            const confetti = [];
+            const colors = ['#ffd54f', '#ffcc02', '#fce4ec', '#f8bbd9', '#e1bee7'];
+            
+            // Create confetti particles
+            for (let i = 0; i < 100; i++) {
+                confetti.push({
+                    x: Math.random() * canvas.width,
+                    y: -10,
+                    vx: (Math.random() - 0.5) * 6,
+                    vy: Math.random() * 3 + 2,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    size: Math.random() * 8 + 4,
+                    rotation: Math.random() * 360,
+                    rotationSpeed: (Math.random() - 0.5) * 10
+                });
+            }
+            
+            function animateConfetti() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                
+                for (let i = confetti.length - 1; i >= 0; i--) {
+                    const particle = confetti[i];
+                    
+                    particle.x += particle.vx;
+                    particle.y += particle.vy;
+                    particle.rotation += particle.rotationSpeed;
+                    particle.vy += 0.1; // gravity
+                    
+                    ctx.save();
+                    ctx.translate(particle.x, particle.y);
+                    ctx.rotate(particle.rotation * Math.PI / 180);
+                    ctx.fillStyle = particle.color;
+                    ctx.fillRect(-particle.size/2, -particle.size/2, particle.size, particle.size);
+                    ctx.restore();
+                    
+                    // Remove particles that are off screen
+                    if (particle.y > canvas.height + 10) {
+                        confetti.splice(i, 1);
+                    }
+                }
+                
+                if (confetti.length > 0) {
+                    confettiAnimationId = requestAnimationFrame(animateConfetti);
+                } else {
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+                }
+            }
+            
+            animateConfetti();
+            
+            // Auto-stop after 3 seconds
+            setTimeout(() => {
+                if (confettiAnimationId) {
+                    cancelAnimationFrame(confettiAnimationId);
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+                }
+            }, 3000);
+        }
+
+        function triggerMiniConfetti() {
+            const canvas = document.getElementById('confetti-canvas');
+            const ctx = canvas.getContext('2d');
+            
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            
+            const confetti = [];
+            const colors = ['#ffd54f', '#ffcc02', '#fce4ec'];
+            
+            // Create fewer particles for mini effect
+            for (let i = 0; i < 20; i++) {
+                confetti.push({
+                    x: canvas.width / 2 + (Math.random() - 0.5) * 200,
+                    y: canvas.height / 2,
+                    vx: (Math.random() - 0.5) * 4,
+                    vy: (Math.random() - 0.5) * 4,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    size: Math.random() * 4 + 2,
+                    life: 1,
+                    decay: Math.random() * 0.02 + 0.01
+                });
+            }
+            
+            function animateMiniConfetti() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                
+                for (let i = confetti.length - 1; i >= 0; i--) {
+                    const particle = confetti[i];
+                    
+                    particle.x += particle.vx;
+                    particle.y += particle.vy;
+                    particle.life -= particle.decay;
+                    
+                    ctx.save();
+                    ctx.globalAlpha = particle.life;
+                    ctx.fillStyle = particle.color;
+                    ctx.fillRect(particle.x, particle.y, particle.size, particle.size);
+                    ctx.restore();
+                    
+                    if (particle.life <= 0) {
+                        confetti.splice(i, 1);
+                    }
+                }
+                
+                if (confetti.length > 0) {
+                    requestAnimationFrame(animateMiniConfetti);
+                } else {
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+                }
+            }
+            
+            animateMiniConfetti();
+        }
+
+        // Intersection Observer for animations
+        function initializeIntersectionObserver() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('loaded');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            document.querySelectorAll('.loading').forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            const canvas = document.getElementById('confetti-canvas');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        });
+
+        // Cleanup on page unload
+        window.addEventListener('beforeunload', () => {
+            stopSlideshow();
+            if (wishInterval) clearInterval(wishInterval);
+            if (confettiAnimationId) cancelAnimationFrame(confettiAnimationId);
+        });
+    </script>
+</body>
+</html>
